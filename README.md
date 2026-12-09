@@ -8,6 +8,7 @@
 </div><br>
 
 **`Website Nexus:`** [Clique aqui!](https://curricularium.infinityfreeapp.com)
+Website está em moto standby, isto é, com valores aleatórios, visto que o projeto era semestral e não está amais sendo aivamente desenvolvido.
 
 Este repositório contém a **continuação e evolução pessoal do website desenvolvido para o Projeto [Nexus](https://github.com/MatheusPinto/Project_Nexus/tree/main/nexus-web)**, originalmente criado para o projeto final da disciplina de `Comunicação de Dados` e ultimo semestre do curso de Eletrônica Industrial.
 
